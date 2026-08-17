@@ -53,19 +53,19 @@
 
 <p align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/DevRiteshSingh">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/ritesh-singh-b29506238/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:ritesh0505singh@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://YOUR_PORTFOLIO.vercel.app/">
+<a href="[https://YOUR_PORTFOLIO.vercel.app/](https://devritesh.vercel.app/)">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -87,19 +87,27 @@
 
 ### 🔗 Daplink
 
-A modern platform for creating personalized links, profiles, posts and community interactions.
+. Co-founded and led a startup focused on helping users create a professional online profile and connect their audience through a single link.
+. Served as CEO & Full-Stack Software   Developer, leading product strategy, development, and technical decisions.
+. Designed and developed the chat system and posting system from scratch.
+. Optimised the application's performance, improving speed, scalability, and overall user experience.
+. Integrated a CDN to enable faster media delivery and improve post loading times.
+. Collaborated on product planning, feature development, deployment, and maintenance, ensuring reliable and scalable releases.
 
-### 🎨 UIXplor
+### 🤖 AI-Coach
 
-A project focused on exploring and building modern, interactive UI/UX experiences.
+. Built an AI-powered web application where users can join a virtual interview with an AI agent.
+. The AI agent conducts the interview, evaluates the candidate's performance, and generates a score.
+. Provides personalised feedback by highlighting the candidate's strengths and weaknesses.
 
-### 🤖 AI Projects
 
-Building AI-powered applications, agents and automation systems while exploring the possibilities of modern AI.
 
-### 🌐 Full-Stack Applications
+### 🎥 Meet AI
 
-Building production-oriented applications using **Next.js, React, Node.js, PostgreSQL and MongoDB**.
+. A Meet AI SaaS platform built with Next.js, React and tRPC. 
+. Empowers users to deploy personalised AI agents that can easily join meetings.
+. Building this involved integrating complex tools like Stream for real-time interactions and BetterAuth for secure authentication
+
 
 ---
 
@@ -121,15 +129,15 @@ Building production-oriented applications using **Next.js, React, Node.js, Postg
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DevRiteshSingh&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true"/>
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=github_dark&hide_border=false"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=DevRiteshSingh&theme=github_dark&hide_border=false"/>
 
 </p>
 
 <p align="center">
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevRiteshSingh&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"/>
 
 </p>
 
