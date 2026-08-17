@@ -53,11 +53,11 @@
 
 <p align="center">
 
-<a href="https://github.com/DevRiteshSingh">
+<a href="https://github.com/DevRiteshSingh" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/ritesh-singh-b29506238/">
+<a href="https://www.linkedin.com/in/ritesh-singh-b29506238/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -65,7 +65,7 @@
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="[https://YOUR_PORTFOLIO.vercel.app/](https://devritesh.vercel.app/)">
+<a href="https://devritesh.vercel.app/" target="_blank">
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
@@ -87,27 +87,27 @@
 
 ### 🔗 Daplink
 
-. Co-founded and led a startup focused on helping users create a professional online profile and connect their audience through a single link.
-. Served as CEO & Full-Stack Software   Developer, leading product strategy, development, and technical decisions.
-. Designed and developed the chat system and posting system from scratch.
-. Optimised the application's performance, improving speed, scalability, and overall user experience.
-. Integrated a CDN to enable faster media delivery and improve post loading times.
-. Collaborated on product planning, feature development, deployment, and maintenance, ensuring reliable and scalable releases.
+* Co-founded and led a startup focused on helping users create a professional online profile and connect their audience through a single link.
+* Served as **CEO & Full-Stack Software Developer**, leading product strategy, development, and technical decisions.
+* Designed and developed the **chat system and posting system** from scratch.
+* Optimised application performance, improving speed, scalability, and overall user experience.
+* Integrated a **CDN for faster media delivery** and improved post loading times.
+* Collaborated on product planning, feature development, deployment, and maintenance to ensure reliable and scalable releases.
 
 ### 🤖 AI-Coach
 
-. Built an AI-powered web application where users can join a virtual interview with an AI agent.
-. The AI agent conducts the interview, evaluates the candidate's performance, and generates a score.
-. Provides personalised feedback by highlighting the candidate's strengths and weaknesses.
-
-
+* Built an **AI-powered web application** where users can participate in virtual interviews with an AI agent.
+* Developed an AI agent capable of conducting interviews and evaluating candidate performance.
+* Implemented an automated scoring system to assess interview performance.
+* Generates **personalised feedback** highlighting the candidate's strengths and areas for improvement.
 
 ### 🎥 Meet AI
 
-. A Meet AI SaaS platform built with Next.js, React and tRPC. 
-. Empowers users to deploy personalised AI agents that can easily join meetings.
-. Building this involved integrating complex tools like Stream for real-time interactions and BetterAuth for secure authentication
-
+* Built a **Meet AI SaaS platform** using Next.js, React, and tRPC.
+* Enables users to deploy personalised **AI agents that can join meetings**.
+* Integrated **Stream** for real-time communication and interactions.
+* Implemented **Better Auth** for secure authentication and user management.
+* Designed the application with a focus on scalability, real-time functionality, and a modern user experience.
 
 ---
 
@@ -129,15 +129,15 @@
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DevRiteshSingh&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DevRiteshSingh&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=DevRiteshSingh&theme=github_dark&hide_border=false"/>
+<img width="49%" src="https://streak-stats.demolab.com/?user=DevRiteshSingh&theme=github-dark&hide_border=true" />
 
 </p>
 
 <p align="center">
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevRiteshSingh&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevRiteshSingh&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
 
 </p>
 
@@ -169,7 +169,7 @@
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
+<img src="https://komarev.com/ghpvc/?username=DevRiteshSingh&label=Profile%20Views&style=for-the-badge&color=0e75b6"/>
 
 </p>
 
