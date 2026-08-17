@@ -20,13 +20,13 @@
 
 🌱 Currently exploring
 
-* Next.js & TypeScript
-* AI Agents & AI-powered applications
-* Node.js & Backend Architecture
-* PostgreSQL & MongoDB
-* Redis & Caching
-* System Design
-* Docker & Cloud Deployment
+* ⚡ Next.js & TypeScript
+* 🤖 AI Agents & AI-powered applications
+* 🟢 Node.js & Backend Architecture
+* 🗄️ PostgreSQL & MongoDB
+* 🔴 Redis & Caching
+* 🏗️ System Design
+* 🐳 Docker & Cloud Deployment
 
 🔭 Currently Building
 
@@ -53,20 +53,20 @@
 
 <p align="center">
 
-<a href="https://github.com/DevRiteshSingh" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://github.com/DevRiteshSingh">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/ritesh-singh-b29506238/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.linkedin.com/in/ritesh-singh-b29506238/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="mailto:ritesh0505singh@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://devritesh.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://devritesh.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </p>
@@ -76,9 +76,7 @@
 # 💻 Tech Stack
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,postgres,mongodb,redis,prisma,docker,git,github,vscode,postman,vercel,aws" />
-
 </p>
 
 ---
@@ -91,23 +89,23 @@
 * Served as **CEO & Full-Stack Software Developer**, leading product strategy, development, and technical decisions.
 * Designed and developed the **chat system and posting system** from scratch.
 * Optimised application performance, improving speed, scalability, and overall user experience.
-* Integrated a **CDN for faster media delivery** and improved post loading times.
-* Collaborated on product planning, feature development, deployment, and maintenance to ensure reliable and scalable releases.
+* Integrated a **CDN** to enable faster media delivery and improve post loading times.
+* Collaborated on product planning, feature development, deployment, and maintenance.
 
 ### 🤖 AI-Coach
 
 * Built an **AI-powered web application** where users can participate in virtual interviews with an AI agent.
 * Developed an AI agent capable of conducting interviews and evaluating candidate performance.
-* Implemented an automated scoring system to assess interview performance.
-* Generates **personalised feedback** highlighting the candidate's strengths and areas for improvement.
+* Implemented automated scoring to assess interview performance.
+* Generates **personalised feedback** highlighting strengths and areas for improvement.
 
 ### 🎥 Meet AI
 
 * Built a **Meet AI SaaS platform** using Next.js, React, and tRPC.
 * Enables users to deploy personalised **AI agents that can join meetings**.
-* Integrated **Stream** for real-time communication and interactions.
+* Integrated **Stream** for real-time interactions.
 * Implemented **Better Auth** for secure authentication and user management.
-* Designed the application with a focus on scalability, real-time functionality, and a modern user experience.
+* Designed the application with scalability and real-time functionality in mind.
 
 ---
 
@@ -128,26 +126,24 @@
 # 📊 GitHub Stats
 
 <p align="center">
-
-<img 
-src="https://github-readme-stats.vercel.app/api?username=DevRiteshSingh&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github"
-height="180"
-/>
-
-<img 
-src="https://streak-stats.demolab.com/?user=DevRiteshSingh&theme=github-dark&hide_border=true"
-height="180"
-/>
-
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DevRiteshSingh&theme=github_dark"
+    width="500"
+  />
 </p>
 
 <p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=DevRiteshSingh&theme=github-dark&hide_border=false"
+    width="500"
+  />
+</p>
 
-<img 
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevRiteshSingh&layout=compact&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&langs_count=8"
-height="180"
-/>
-
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DevRiteshSingh&theme=github_dark"
+    width="500"
+  />
 </p>
 
 ---
@@ -155,12 +151,10 @@ height="180"
 # 📈 GitHub Activity
 
 <p align="center">
-
-<img 
-src="https://github-readme-activity-graph.vercel.app/graph?username=DevRiteshSingh&bg_color=0d1117&color=00bfff&line=00bfff&point=ffffff&area=true&hide_border=true"
-width="95%"
-/>
-
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DevRiteshSingh&theme=github_dark"
+    width="800"
+  />
 </p>
 
 ---
@@ -180,11 +174,9 @@ width="95%"
 # ✍️ Random Dev Quote
 
 <p align="center">
-
-<img 
-src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
-/>
-
+  <img
+    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
+  />
 </p>
 
 ---
@@ -192,19 +184,15 @@ src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonigh
 # 👀 Profile Views
 
 <p align="center">
-
-<img 
-src="https://komarev.com/ghpvc/?username=DevRiteshSingh&label=Profile%20Views&style=for-the-badge&color=0e75b6"
-/>
-
+  <img
+    src="https://komarev.com/ghpvc/?username=DevRiteshSingh&label=Profile%20Views&style=for-the-badge&color=0e75b6"
+  />
 </p>
 
 ---
 
 <p align="center">
-
-<img 
-src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:9333ea&height=120&section=footer"
-/>
-
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:9333ea&height=120&section=footer"
+  />
 </p>
