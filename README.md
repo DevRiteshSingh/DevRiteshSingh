@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="320" />
+  <img 
+    src="https://media.tenor.com/Hg4jUD7qrYMAAAAe/hack-the-planet-hacker-cat.png"
+    width="360"
+    alt="Hacker Cat"
+  />
 </p>
 
 ---
